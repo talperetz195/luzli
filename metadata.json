@@ -1,0 +1,6 @@
+{
+  "name": "Luzli",
+  "description": "לוז שמותאם אישית אלייך — מערכת ניהול משימות וזמן רכה לסטודנטים",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --luzli-cream: #FAF7EF;
+    --luzli-paper: #FDFBF5;
+    --luzli-sand: #DFCBB0;
+    --luzli-sand-soft: #EFE5D3;
+    --luzli-sage: #6E855B;
+    --luzli-forest: #3A492E;
+    --luzli-blue: #BDD2E4;
+    --luzli-blush: #F0C9C2;
+    --luzli-border: #E5DEC9;
+  }
+
+  html {
+    font-family: 'Heebo', system-ui, -apple-system, sans-serif;
+    direction: rtl;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Rubik', 'Heebo', system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
